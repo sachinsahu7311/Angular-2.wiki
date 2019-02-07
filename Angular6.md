@@ -51,6 +51,12 @@ new javascript work for old browser.new es6 syntax not parse in old browser.
 ### Webpack
 Package Management take all js image bundle and give final folder.
 
+runtime.js
+This is for webpack runtime.
+vendor.js which have actual code componenet module model.
+main.js This point to the first module of your project.
+style.js all css code goes here.
+
 
 
 
