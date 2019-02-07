@@ -4,7 +4,7 @@ Is a super set of java script and also provide a structure of type checking.In l
 2) Type hinting and Typecasting-is variable is given a certain number.The language is checking the type while in developing and resolved it before deploy
 
 ### e2e:
-for testing purpose and dist for final complied java script
+for testing purpose and dist for for production final complied java script
 
 ### package.json 
 Two dependency ,devdependency is not going for production like karma jasmin.
