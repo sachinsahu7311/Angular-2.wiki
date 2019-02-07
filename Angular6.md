@@ -14,3 +14,15 @@ which es6 after deploy where js file created.
 ### angular json
 architect -have all command that builder provided like outpath, sourece file,start ts file .
 
+# Angular
+Angular is a binding framerwork for model to view
+
+### Componenet
+we have java script model and UI in angular is a binding framework which will bind java script object.so for model to view communication is happening with component. 
+
+
+### Module 
+group of component is module. 
+
+
+
