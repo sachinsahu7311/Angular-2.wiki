@@ -24,5 +24,35 @@ we have java script model and UI in angular is a binding framework which will bi
 ### Module 
 group of component is module. 
 
+### Expression:
+Expression in curly bracket.Help us to display values and property of component in UI and mix nicely with html its also called as interpollution.
+
+### Interpolation:
+?
+
+### Decorator:
+@componeent. in java like @annotation or in dot net in attribute. @componeent is come from angular core framework just like java we take this library.
+
+### @ngmodel Decorator
+In declaration add all component
+
+### bootstrap
+which is the startup component .
+
+### import, export
+First export then only import.
+
+Main.ts
+We have different componeent in application but which us starting point .it mention in platformBrowserDynamic.bootstrap module of our project.
+
+polyfill.ts
+new javascript work for old browser.new es6 syntax not parse in old browser.
+
+
+
+
+
+
+
 
 
