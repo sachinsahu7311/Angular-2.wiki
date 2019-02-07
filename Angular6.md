@@ -48,6 +48,10 @@ We have different componeent in application but which us starting point .it ment
 ### polyfill.ts
 new javascript work for old browser.new es6 syntax not parse in old browser.
 
+### Webpack
+Package Management take all js image bundle and give final folder.
+
+
 
 
 
