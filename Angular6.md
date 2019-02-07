@@ -3,11 +3,14 @@ Is a super set of java script and also provide a structure of type checking.In l
 1) Creates Big Applications
 2) Type hinting and Typecasting-is variable is given a certain number.The language is checking the type while in developing and resolved it before deploy
 
-## e2e for testing purpose and dist for final complied java script
+### e2e:
+for testing purpose and dist for final complied java script
 
-## package.json 
+### package.json 
 Two dependency ,devdependency is not going for production like karma jasmin.
-## 
-ts config- which es6 after deploy where js file created
- 
+### ts config 
+which es6 after deploy where js file created.
+
+### angular json
+architect -have all command that builder provided like outpath, sourece file,start ts file .
 
