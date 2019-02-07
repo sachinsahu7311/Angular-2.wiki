@@ -42,10 +42,10 @@ which is the startup component .
 ### import, export
 First export then only import.
 
-Main.ts
+### Main.ts
 We have different componeent in application but which us starting point .it mention in platformBrowserDynamic.bootstrap module of our project.
 
-polyfill.ts
+### polyfill.ts
 new javascript work for old browser.new es6 syntax not parse in old browser.
 
 
